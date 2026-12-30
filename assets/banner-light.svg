@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t">
+  <title id="t">Amirhossein Rastegar, Frontend Tech Lead</title>
+  <rect width="1280" height="320" rx="12" fill="#F4F3EF"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="72" y="142" font-size="88" font-weight="600" letter-spacing="-2" fill="#1C1E21">Amirhossein Rastegar</text>
+    <text x="75" y="248" font-size="52" fill="#565A60">Frontend Tech Lead</text>
+  </g>
+  <!-- An airfoil drawn as Bezier curves, with its control handles showing -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M848 236H1232" stroke="#A9A79F" stroke-width="1.5" stroke-dasharray="18 6 3 6"/>
+    <path d="M1200 236C1060 196 880 176 880 232C880 266 1030 256 1200 236Z" stroke="#1C1E21" stroke-width="3"/>
+    <path d="M1200 236L1060 196M880 232V176" stroke="#B25E00" stroke-width="2"/>
+  </g>
+  <g fill="#B25E00">
+    <circle cx="1060" cy="196" r="6"/><circle cx="880" cy="176" r="6"/>
+  </g>
+  <g fill="#F4F3EF" stroke="#B25E00" stroke-width="2.5">
+    <rect x="1194" y="230" width="12" height="12"/><rect x="874" y="226" width="12" height="12"/>
+  </g>
+</svg>
